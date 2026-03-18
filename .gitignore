@@ -1,0 +1,4 @@
+signalscope/build/
+signalscope/.dart_tool/
+signalscope/android/.gradle/
+signalscope/android/local.properties
